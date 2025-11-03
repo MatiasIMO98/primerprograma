@@ -20,7 +20,7 @@ void main() {
             """ + fechaDeLanzamiento;
     IO.println(sinopsis);
 
-    int clasificacion = (int) media/2;
+    int clasificacion = (int) (media/2);
     IO.println(clasificacion);
 
 }
