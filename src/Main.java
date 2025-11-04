@@ -23,4 +23,6 @@ void main() {
     int clasificacion = (int) (media/2);
     IO.println(clasificacion);
 
+
+
 }
